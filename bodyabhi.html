@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>WildWorld Zoo</title>
+<link rel="icon" type="image/png" href="zooicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>🦁 WildWorld Zoo</h1>
+
+<input type="text" id="searchBar" placeholder="Search animals...">
+
+<div class="filters">
+<button onclick="filterAnimals('all')">All</button>
+<button onclick="filterAnimals('mammal')">Mammals</button>
+<button onclick="filterAnimals('reptile')">Reptiles</button>
+<button onclick="filterAnimals('amphibian')">Amphibians</button>
+<button onclick="filterAnimals('bird')">Birds</button>
+</div>
+
+</header>
+
+
+<section class="animal-container" id="animalContainer">
+
+
+<div class="animal-card" data-name="lion" data-type="mammal">
+<img src="lion.jpeg">
+<h2>Lion</h2>
+<p><b>Type:</b> Mammal</p>
+<p><b>Location:</b> Africa</p>
+<p><b>Diet:</b> Carnivore</p>
+<p><b>Status:</b> Vulnerable</p>
+<p><b>Specialty:</b> Known as the King of the Jungle and lives in groups called prides.</p>
+</div>
+
+
+<div class="animal-card" data-name="elephant" data-type="mammal">
+<img src="elephant.jpeg">
+<h2>Elephant</h2>
+<p><b>Type:</b> Mammal</p>
+<p><b>Location:</b> Africa & Asia</p>
+<p><b>Diet:</b> Herbivore</p>
+<p><b>Status:</b> Endangered</p>
+<p><b>Specialty:</b> Largest land animal with strong memory.</p>
+</div>
+
+
+<div class="animal-card" data-name="frog" data-type="amphibian">
+<img src="frop.jpeg">
+<h2>Frog</h2>
+<p><b>Type:</b> Amphibian</p>
+<p><b>Location:</b> Worldwide</p>
+<p><b>Diet:</b> Insects</p>
+<p><b>Status:</b> Least Concern</p>
+<p><b>Specialty:</b> Can live both in water and on land.</p>
+</div>
+
+
+<div class="animal-card" data-name="crocodile" data-type="reptile">
+<img src="crocodile.jpeg">
+<h2>Crocodile</h2>
+<p><b>Type:</b> Reptile</p>
+<p><b>Location:</b> Africa, Asia, Australia</p>
+<p><b>Diet:</b> Carnivore</p>
+<p><b>Status:</b> Least Concern</p>
+<p><b>Specialty:</b> Powerful bite and lives in rivers and swamps.</p>
+</div>
+
+
+<div class="animal-card" data-name="eagle" data-type="bird">
+<img src="eagle.jpeg">
+<h2>Eagle</h2>
+<p><b>Type:</b> Bird</p>
+<p><b>Location:</b> Worldwide</p>
+<p><b>Diet:</b> Carnivore</p>
+<p><b>Status:</b> Least Concern</p>
+<p><b>Specialty:</b> Incredible eyesight and powerful flight.</p>
+</div>
+
+
+<div class="animal-card" data-name="panda" data-type="mammal">
+<img src="panda.jpeg">
+<h2>Panda</h2>
+<p><b>Type:</b> Mammal</p>
+<p><b>Location:</b> China</p>
+<p><b>Diet:</b> Bamboo</p>
+<p><b>Status:</b> Vulnerable</p>
+<p><b>Specialty:</b> Famous for black and white fur.</p>
+</div>
+
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
